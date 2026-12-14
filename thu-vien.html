@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sắc Việt - Thư viện trang phục</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #fbf5eb;
+    color: #49352d;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(120deg, #54221f, #914536, #b57b49);
+    color: #fff4df;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+nav {
+    background: #49211e;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #c18a4c;
+    color: #382019;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.intro {
+    text-align: center;
+    padding: 40px 10px 25px;
+}
+
+.intro h2 {
+    color: #843d30;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #843d30;
+    font-size: 26px;
+    margin: 35px 0 12px;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 28px;
+    color: #72594b;
+}
+
+.sub-title {
+    color: #843d30;
+    font-size: 22px;
+    margin: 38px 0 20px;
+    padding-left: 13px;
+    border-left: 5px solid #b57b49;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.photo {
+    position: relative;
+    background: #fffdf8;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(70, 35, 20, 0.13);
+    border: 1px solid #eadbc5;
+    transition: transform 0.3s;
+}
+
+.photo:hover {
+    transform: translateY(-5px);
+}
+
+.photo img {
+    width: 100%;
+    height: 275px;
+    object-fit: cover;
+    display: block;
+    background: #eadbc5;
+}
+
+.photo.image-error::before {
+    content: "Hình ảnh tạm thời không tải được";
+    display: flex;
+    height: 275px;
+    align-items: center;
+    justify-content: center;
+    color: #795348;
+    background: #eadbc5;
+    font-size: 14px;
+    text-align: center;
+    padding: 15px;
+}
+
+.photo-content {
+    padding: 16px;
+}
+
+.tag {
+    display: inline-block;
+    background: #f0dfc5;
+    color: #79372c;
+    padding: 4px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.photo h3 {
+    color: #853e30;
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.photo p {
+    font-size: 14px;
+}
+
+.video-section {
+    margin: 55px 0 40px;
+    padding: 30px;
+    background: #efe0cb;
+    border-radius: 15px;
+}
+
+.video-section > p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+.video-card {
+    max-width: 850px;
+    margin: auto;
+    background: #fffdf8;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(70, 35, 20, 0.15);
+}
+
+.video-card iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.video-info {
+    padding: 18px 22px;
+}
+
+.video-info h3 {
+    color: #853e30;
+    margin-bottom: 5px;
+}
+
+.message {
+    text-align: center;
+    background: #fffdf8;
+    border: 1px solid #eadbc5;
+    border-radius: 12px;
+    padding: 28px;
+    margin: 40px 0;
+}
+
+.message h2 {
+    color: #843d30;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #49211e;
+    color: #fff0db;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+@media(max-width: 850px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .video-section {
+        padding: 18px 12px;
+    }
+}
+/* Điều chỉnh banner đầu trang */
+header.site-banner {
+    height: 330px;
+    padding: 0;
+    background: none;
+    overflow: hidden;
+}
+
+header.site-banner img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+<header class="site-banner">
+    <img src="images/banner-moi.png" alt="Banner Sắc Việt">
+</header>
+
+
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="trang-phuc.html">Các loại trang phục</a>
+    <a href="vung-mien.html">Trang phục các dân tộc</a>
+    <a href="thu-vien.html" class="active">Thư viện</a>
+    <a href="lien-he.html">Liên hệ</a>
+</nav>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>KHÔNG GIAN SẮC MÀU TRANG PHỤC VIỆT</h2>
+        <p>
+            Mỗi bộ trang phục đều mang một nét đẹp riêng.
+            Từ trang phục của các dân tộc đến những kiểu y phục
+            Việt Nam qua các thời kỳ, tất cả cùng tạo nên
+            bức tranh văn hóa phong phú và đầy màu sắc.
+            Hãy cùng khám phá bộ sưu tập hình ảnh dưới đây!
+        </p>
+    </section>
+
+    <!-- PHẦN 1: TRANG PHỤC CÁC DÂN TỘC -->
+
+    <h2 class="section-title">🌺 SẮC MÀU TRANG PHỤC CÁC DÂN TỘC</h2>
+
+    <p class="section-description">
+        Khám phá vẻ đẹp của một số bộ trang phục truyền thống
+        được lưu giữ trong đời sống và các bảo tàng văn hóa.
+    </p>
+
+    <h3 class="sub-title">Những sắc màu văn hóa cộng đồng</h3>
+
+    <section class="gallery">
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20colorful%20discovery.jpg"
+                alt="Trang phục dân tộc vùng Ba Bể"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Miền Bắc</span>
+                <h3>Trang phục dân tộc vùng Ba Bể</h3>
+                <p>
+                    Hình ảnh trang phục của cộng đồng dân tộc thiểu số
+                    tại vùng Ba Bể, nổi bật với màu sắc và hoa văn riêng.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Trang%20phuc%20Ba%20Na.jpg"
+                alt="Trang phục truyền thống Ba Na"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Tây Nguyên</span>
+                <h3>Trang phục dân tộc Ba Na</h3>
+                <p>
+                    Bộ trang phục nam và nữ Ba Na được lưu giữ
+                    tại Bảo tàng Dân tộc học Việt Nam.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Costume%2C%20Cham%2C%20An%20Giang%2C%201956%2C%20view%201%2C%20brocade%20with%20silk%20skirt%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC04092.JPG"
+                alt="Trang phục Chăm trưng bày tại bảo tàng"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Dân tộc Chăm</span>
+                <h3>Trang phục Chăm An Giang</h3>
+                <p>
+                    Trang phục dệt thổ cẩm kết hợp với váy lụa,
+                    thể hiện nét đẹp trong nghệ thuật dệt truyền thống.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Costume%2C%20Dao%20Do%2C%20Lao%20Cai%2C%201972%2C%20handmade%20cotton%2C%20industial%20cotton%20with%20natural%20embroidered%20patterns%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC03737.JPG"
+                alt="Trang phục Dao đỏ tại bảo tàng"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Dân tộc Dao</span>
+                <h3>Trang phục Dao đỏ</h3>
+                <p>
+                    Bộ trang phục được làm từ vải bông,
+                    trang trí bằng những họa tiết thêu thủ công.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Costume%2C%20Bru%20-%20Van%20Kieu%2C%20Quang%20Tri%2C%202002%2C%20view%201%2C%20handmade%20cotton%2C%20French%20Indochinese%20coins%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC03885.JPG"
+                alt="Trang phục Bru Vân Kiều"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Miền Trung</span>
+                <h3>Trang phục Bru – Vân Kiều</h3>
+                <p>
+                    Trang phục dệt thủ công với chất liệu bông
+                    và các chi tiết trang trí đặc trưng.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Folk%20costume%20photo%20shoot%20at%20Cham%20Towers%2C%20Mui%20Ne%2C%20Vietnam.jpg"
+                alt="Trang phục dân gian chụp tại tháp Chăm"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Trang phục dân gian</span>
+                <h3>Sắc phục trong không gian văn hóa</h3>
+                <p>
+                    Hình ảnh trang phục dân gian được giới thiệu
+                    tại khu vực tháp Chăm ở Mũi Né.
+                </p>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- PHẦN 2: TRANG PHỤC XƯA ĐẾN NAY -->
+
+    <h2 class="section-title">✨ TRANG PHỤC VIỆT NAM XƯA VÀ NAY</h2>
+
+    <p class="section-description">
+        Một vài hình ảnh tiêu biểu về sự đa dạng của y phục Việt Nam,
+        từ lễ phục cung đình, trang phục đầu thế kỷ XX đến thời trang hiện đại.
+    </p>
+
+    <h3 class="sub-title">Từ nét xưa đến phong cách mới</h3>
+
+    <section class="gallery">
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Nam%20Ph%C6%B0%C6%A1ng%20empress%20of%20Vietnam.jpg"
+                alt="Hoàng hậu Nam Phương trong áo Nhật Bình"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Lễ phục cung đình</span>
+                <h3>Áo Nhật Bình</h3>
+                <p>
+                    Hình ảnh Hoàng hậu Nam Phương trong áo Nhật Bình,
+                    một kiểu lễ phục cung đình thời Nguyễn.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/C%E1%BB%91%20b%E1%BB%99%20tr%C6%B0%E1%BB%9Fng%20Nguy%E1%BB%85n%20V%C4%83n%20Huy%C3%AAn%20v%C3%A0%20v%E1%BB%A3.jpg"
+                alt="Đám cưới năm 1936 với áo ngũ thân và áo Nhật Bình"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Năm 1936</span>
+                <h3>Trang phục trong lễ cưới xưa</h3>
+                <p>
+                    Tư liệu đám cưới năm 1936, ghi lại hình ảnh
+                    áo ngũ thân của nam giới và áo Nhật Bình của nữ giới.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A0%20lu%E1%BA%ADt-s%C6%B0%20Nguy%E1%BB%85n-th%E1%BB%8B-H%E1%BA%ADu%20m%E1%BA%B7c%20y-ph%E1%BB%A5c%20t%C3%A2n-th%E1%BB%9Di%20ki%E1%BB%83u%20Lemur%2C%201936.jpg"
+                alt="Y phục tân thời kiểu Lemur năm 1936"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Thập niên 1930</span>
+                <h3>Y phục tân thời kiểu Lemur</h3>
+                <p>
+                    Một hình ảnh tiêu biểu cho sự đổi mới
+                    trong cách ăn mặc của phụ nữ Việt Nam đầu thế kỷ XX.
+                </p>
+            </div>
+        </article>
+
+        <article class="photo">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg"
+                alt="Áo dài Việt Nam hiện đại"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-error')">
+            <div class="photo-content">
+                <span class="tag">Hiện đại</span>
+                <h3>Áo dài ngày nay</h3>
+                <p>
+                    Áo dài tiếp tục được yêu thích trong học đường,
+                    lễ hội, sự kiện và các hoạt động văn hóa.
+                </p>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- VIDEO GIỮ NGUYÊN -->
+
+    <section class="video-section">
+
+        <h2 class="section-title">🎬 VIDEO KHÁM PHÁ TRANG PHỤC VIỆT</h2>
+
+        <p>
+            Cùng tìm hiểu hình ảnh người Việt trong trang phục
+            truyền thống qua những thước phim tư liệu.
+        </p>
+
+        <div class="video-card">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/W0K4r1JCqlc"
+                title="Trang phục người Việt hơn 100 năm trước"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+
+            <div class="video-info">
+                <h3>Trang phục người Việt hơn 100 năm trước</h3>
+                <p>
+                    Video tư liệu giới thiệu hình ảnh trang phục
+                    người Việt trong những giai đoạn trước đây.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="message">
+        <h2>❤️ GÌN GIỮ VẺ ĐẸP TRANG PHỤC VIỆT</h2>
+        <p>
+            Dù là trang phục của dân tộc nào hay thuộc thời kỳ nào,
+            mỗi bộ y phục đều mang trong mình những giá trị văn hóa
+            đáng trân trọng. Hãy cùng tìm hiểu, bảo tồn và lan tỏa
+            vẻ đẹp trang phục truyền thống Việt Nam.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <strong>SẮC VIỆT – VẺ ĐẸP TRANG PHỤC TRUYỀN THỐNG VIỆT NAM</strong>
+    <p>Gìn giữ bản sắc – Lan tỏa văn hóa Việt</p>
+    <p>© 2026</p>
+</footer>
+
+</body>
+</html>

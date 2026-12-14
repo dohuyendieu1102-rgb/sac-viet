@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liên hệ | SẮC VIỆT</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #f8f1e7;
+    color: #493027;
+    line-height: 1.7;
+}
+
+header {
+    background: #702d2d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #f2dfbd;
+}
+
+nav {
+    background: #542020;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 5px;
+}
+
+nav a:hover, nav a.active {
+    background: #b98a50;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.page-title {
+    text-align: center;
+    color: #782f2f;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(70,35,25,0.10);
+    border-top: 4px solid #b98a50;
+}
+
+.card h2 {
+    color: #782f2f;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.message {
+    text-align: center;
+    background: #fbf2e5;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.message strong {
+    display: block;
+    color: #8b3a32;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.info p {
+    margin: 10px 0;
+}
+
+.info a {
+    color: #8b3a32;
+    font-weight: bold;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.members {
+    list-style: none;
+}
+
+.members li {
+    background: #fbf4e9;
+    padding: 11px 15px;
+    margin: 9px 0;
+    border-left: 4px solid #b98a50;
+    border-radius: 6px;
+}
+
+.members span {
+    color: #8b3a32;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+form label {
+    display: block;
+    margin: 13px 0 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7c5ae;
+    border-radius: 7px;
+    font-family: Arial, Tahoma, sans-serif;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    background: #782f2f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 18px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #a45b43;
+}
+
+#result {
+    margin-top: 15px;
+    color: #28733c;
+    font-weight: bold;
+}
+
+footer {
+    background: #542020;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+/* Điều chỉnh banner đầu trang */
+header.site-banner {
+    height: 320px;
+    padding: 0;
+    background: none;
+    overflow: hidden;
+}
+
+header.site-banner img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+<header class="site-banner">
+    <img src="images/banner-moi.png" alt="Banner Sắc Việt">
+</header>
+
+
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="trang-phuc.html">Trang phục</a>
+    <a href="vung-mien.html">Vùng miền</a>
+    <a href="thu-vien.html">Thư viện</a>
+    <a href="lien-he.html" class="active">Liên hệ</a>
+</nav>
+
+<main class="container">
+
+    <h1 class="page-title">LIÊN HỆ VỚI CHÚNG TÔI</h1>
+    <p class="description">
+        Cảm ơn bạn đã ghé thăm và khám phá website SẮC VIỆT!
+    </p>
+
+    <!-- THÔNG ĐIỆP -->
+    <section class="card">
+        <h2>Thông điệp của nhóm</h2>
+        <div class="message">
+            <strong>“Giữ gìn nét đẹp xưa – Lan tỏa bản sắc Việt.”</strong>
+            <p>
+                Trang phục truyền thống là niềm tự hào và là một phần
+                quý giá của văn hóa dân tộc. Hãy cùng trân trọng,
+                gìn giữ và phát huy những giá trị ấy!
+            </p>
+        </div>
+    </section>
+
+    <!-- THÔNG TIN LIÊN HỆ -->
+    <section class="card info">
+        <h2>Thông tin liên hệ</h2>
+        <p><strong>Tên nhóm:</strong> BÁ KHÍ NUMBER ONE</p>
+        <p><strong>Email:</strong>
+            <a href="mailto:bakhinumberone@gmail.com">
+                bakhinumberone@gmail.com
+            </a>
+        </p>
+        <p><strong>Dự án:</strong> Website tìm hiểu trang phục truyền thống Việt Nam</p>
+    </section>
+
+    <!-- THÀNH VIÊN -->
+    <section class="card">
+        <h2>Thành viên nhóm</h2>
+        <ul class="members">
+            <li><span>01.</span> Đỗ Huyền Diệu</li>
+            <li><span>02.</span> Võ Văn Đức</li>
+            <li><span>03.</span> Phạm Diệu Linh</li>
+            <li><span>04.</span> Nguyễn Thị Mỹ Duyên</li>
+            <li><span>05.</span> Nguyễn Thị Thanh Hiền</li>
+        </ul>
+    </section>
+
+    <!-- GÓP Ý -->
+    <section class="card">
+        <h2>Góp ý từ bạn đọc</h2>
+        <p>
+            Chúng mình luôn mong muốn hoàn thiện website ngày càng tốt hơn.
+            Hãy để lại ý kiến, nhận xét hoặc đề xuất của bạn nhé!
+        </p>
+
+        <form id="feedbackForm">
+
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name"
+                   placeholder="Nhập họ và tên của bạn" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Nhập email của bạn">
+
+            <label for="topic">Nội dung góp ý:</label>
+            <select id="topic">
+                <option>Góp ý về nội dung website</option>
+                <option>Góp ý về hình ảnh</option>
+                <option>Góp ý về giao diện</option>
+                <option>Đề xuất nội dung mới</option>
+                <option>Ý kiến khác</option>
+            </select>
+
+            <label for="feedback">Lời góp ý của bạn:</label>
+            <textarea id="feedback"
+                      placeholder="Hãy chia sẻ ý kiến của bạn..."
+                      required></textarea>
+
+            <button type="submit">Gửi góp ý</button>
+
+            <p id="result"></p>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p><strong>SẮC VIỆT – BÁ KHÍ NUMBER ONE</strong></p>
+    <p>Trân trọng cảm ơn quý thầy cô và các bạn đã quan tâm!</p>
+    <p>© 2026 - Lan tỏa vẻ đẹp văn hóa Việt Nam</p>
+</footer>
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("result").textContent =
+        "Cảm ơn bạn đã gửi góp ý! Nhóm BÁ KHÍ NUMBER ONE rất trân trọng ý kiến của bạn.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

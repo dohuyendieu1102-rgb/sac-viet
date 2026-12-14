@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Áo dài Việt Nam - Sắc Việt</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #fbf5ed;
+    color: #493b32;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* BANNER */
+.site-banner {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #782b32;
+}
+
+.site-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* MENU */
+nav {
+    background: #a34843;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 10px;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 13px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: #782b32;
+}
+
+/* NỘI DUNG */
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.page-title {
+    text-align: center;
+    color: #873b37;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8b7164;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+/* ẢNH LỚN */
+.hero {
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(80,40,25,.12);
+    margin-bottom: 35px;
+}
+
+.hero img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 10px;
+    display: block;
+}
+
+.hero p {
+    text-align: center;
+    color: #80665a;
+    font-size: 14px;
+    padding: 10px 5px 3px;
+}
+
+/* CÁC PHẦN GIỚI THIỆU */
+.content-section {
+    background: white;
+    padding: 27px;
+    border-radius: 13px;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 14px rgba(80,40,25,.08);
+}
+
+.content-section h2 {
+    color: #873b37;
+    font-size: 23px;
+    margin-bottom: 15px;
+    border-left: 5px solid #b66a5c;
+    padding-left: 12px;
+}
+
+.content-section p {
+    text-align: justify;
+    margin-bottom: 13px;
+    font-size: 16px;
+}
+
+/* THƯ VIỆN ẢNH */
+.gallery-title {
+    text-align: center;
+    color: #873b37;
+    font-size: 27px;
+    margin: 38px 0 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.gallery-item {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(80,40,25,.12);
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+    display: block;
+    transition: transform .3s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+.gallery-item p {
+    text-align: center;
+    color: #873b37;
+    font-weight: bold;
+    padding: 12px 5px 5px;
+}
+
+/* THÔNG ĐIỆP */
+.message {
+    background: #f0e1cf;
+    padding: 28px;
+    border-radius: 13px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.message h2 {
+    color: #873b37;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.message p {
+    font-size: 16px;
+    text-align: center;
+}
+
+/* NÚT QUAY LẠI */
+.back {
+    display: inline-block;
+    background: #a34843;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin: 30px 0;
+    font-weight: bold;
+}
+
+.back:hover {
+    background: #782b32;
+}
+
+/* CHÂN TRANG */
+footer {
+    background: #782b32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 20px;
+}
+
+footer h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 4px;
+}
+
+/* ĐIỆN THOẠI */
+@media(max-width: 850px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .site-banner {
+        height: 140px;
+    }
+
+    .container {
+        padding: 22px 14px;
+    }
+
+    .page-title {
+        font-size: 25px;
+    }
+
+    .hero img {
+        height: 280px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 300px;
+    }
+
+    .content-section {
+        padding: 19px;
+    }
+
+    .content-section h2 {
+        font-size: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 7px 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BANNER -->
+<header class="site-banner">
+    <img src="images/banner-moi.png"
+         alt="Sắc Việt - Trang phục truyền thống Việt Nam">
+</header>
+
+<!-- MENU -->
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="trang-phuc.html">Trang phục tiêu biểu</a>
+    <a href="vung-mien.html">Vùng miền</a>
+    <a href="thu-vien.html">Thư viện</a>
+    <a href="lien-he.html">Liên hệ</a>
+</nav>
+
+<main class="container">
+
+<h1 class="page-title">ÁO DÀI VIỆT NAM</h1>
+
+<p class="subtitle">
+Vẻ đẹp duyên dáng, thanh lịch và niềm tự hào văn hóa Việt
+</p>
+
+<!-- ẢNH GIỚI THIỆU LỚN -->
+<div class="hero">
+    <img
+    src="https://images.unsplash.com/photo-1741015624963-059e26f7426d?auto=format&fit=crop&w=1400&q=85"
+    alt="Thiếu nữ mặc áo dài trắng bên công trình truyền thống">
+
+    <p>Áo dài trắng – nét đẹp thanh lịch của người phụ nữ Việt Nam</p>
+</div>
+
+<!-- PHẦN 1 -->
+<section class="content-section">
+
+<h2>1. Giới thiệu về áo dài Việt Nam</h2>
+
+<p>
+Áo dài là một trong những trang phục truyền thống tiêu biểu
+và nổi bật nhất của Việt Nam. Với thiết kế mềm mại, thanh lịch,
+áo dài tôn lên vẻ đẹp duyên dáng của người mặc và thể hiện
+nét đẹp văn hóa đặc trưng của dân tộc.
+</p>
+
+<p>
+Áo dài thường gồm phần áo dài có hai tà trước và sau,
+kết hợp với quần dài. Trang phục được may từ nhiều chất liệu
+như lụa, gấm, voan và các loại vải mềm mại khác.
+</p>
+
+<p>
+Ngày nay, áo dài xuất hiện trong ngày lễ, Tết, lễ cưới,
+trường học, các chương trình văn nghệ và sự kiện văn hóa.
+</p>
+
+</section>
+
+<!-- PHẦN 2 -->
+<section class="content-section">
+
+<h2>2. Lịch sử hình thành và phát triển</h2>
+
+<p>
+Áo dài Việt Nam có quá trình hình thành và phát triển lâu dài,
+gắn liền với lịch sử trang phục của người Việt. Qua nhiều
+thời kỳ, trang phục có những thay đổi về kiểu dáng, chất liệu
+và cách trang trí.
+</p>
+
+<p>
+Từ những kiểu áo truyền thống trong quá khứ, áo dài dần được
+cải tiến với phần thân áo vừa vặn, hai tà áo xẻ mềm mại
+và quần dài đi kèm.
+</p>
+
+<p>
+Đặc biệt, trong thế kỷ XX, áo dài có nhiều thay đổi về thiết kế,
+tạo nên những kiểu dáng phong phú. Đến hiện nay, áo dài vẫn
+được gìn giữ và tiếp tục sáng tạo để phù hợp với cuộc sống
+hiện đại.
+</p>
+
+</section>
+
+<!-- PHẦN 3 -->
+<section class="content-section">
+
+<h2>3. Đặc điểm nổi bật của áo dài</h2>
+
+<p>
+<strong>Kiểu dáng:</strong> Áo dài có phần thân áo được may
+vừa vặn, hai tà áo mềm mại, xẻ từ phần eo xuống dưới,
+thường kết hợp với quần dài.
+</p>
+
+<p>
+<strong>Chất liệu:</strong> Lụa, gấm, voan và nhiều loại vải
+khác được sử dụng để tạo nên những bộ áo dài đẹp và thoải mái.
+</p>
+
+<p>
+<strong>Màu sắc:</strong> Áo dài có nhiều màu sắc như trắng,
+đỏ, vàng, hồng, xanh và tím. Mỗi màu mang đến một vẻ đẹp
+riêng.
+</p>
+
+<p>
+<strong>Họa tiết:</strong> Hoa sen, hoa mai, chim phượng,
+cảnh quê hương và các họa tiết truyền thống thường được
+sử dụng để trang trí áo dài.
+</p>
+
+</section>
+
+<!-- PHẦN 4 -->
+<section class="content-section">
+
+<h2>4. Những kiểu áo dài phổ biến</h2>
+
+<p>
+Áo dài truyền thống có thiết kế thanh lịch, thường có cổ cao,
+tay dài và hai tà áo mềm mại.
+</p>
+
+<p>
+Áo dài học sinh thường có màu trắng, mang vẻ đẹp trong sáng,
+gắn liền với hình ảnh tuổi học trò Việt Nam.
+</p>
+
+<p>
+Áo dài cách tân có kiểu dáng và cách phối hợp trang phục
+đa dạng hơn, phù hợp với nhiều hoạt động trong cuộc sống
+hiện đại nhưng vẫn giữ nét đặc trưng của áo dài Việt Nam.
+</p>
+
+</section>
+
+<!-- THƯ VIỆN HÌNH ẢNH -->
+<h2 class="gallery-title">5. VẺ ĐẸP ÁO DÀI QUA HÌNH ẢNH</h2>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/8/81/%C3%81o_d%C3%A0i_h%E1%BB%93_G%C6%B0%C6%A1m.jpg"
+alt="Áo dài bên hồ Gươm">
+<p>Áo dài bên hồ Gươm</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/3/3b/%C3%81o_D%C3%A0i_2014.jpg"
+alt="Áo dài màu tím">
+<p>Áo dài truyền thống màu tím</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/8/81/%C3%81o_d%C3%A0i_h%E1%BB%93_G%C6%B0%C6%A1m.jpg"
+alt="Thiếu nữ trong tà áo dài">
+<p>Áo dài duyên dáng</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://adventure-journey.com/upload/image/ourblogs/vietnamese-women.jpg"
+alt="Áo dài nhiều màu sắc">
+<p>Áo dài nhiều màu sắc</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://glideonlinetravelclinic.com.au/cdn/shop/files/Destination_Vietnam.jpg?v=1730778434&width=1500"
+alt="Áo dài trắng và nón lá">
+<p>Áo dài trắng và nón lá</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://i.ex-cdn.com/vntravellive.com/files/news/2019/10/16/mien-ve-tham-quan-di-tich-hue-ngay-20-10-005807.jpg"
+alt="Áo dài tại cố đô Huế">
+<p>Áo dài trong không gian cố đô Huế</p>
+</div>
+
+</div>
+
+<!-- PHẦN 6 -->
+<section class="content-section">
+
+<h2>6. Ý nghĩa văn hóa của áo dài</h2>
+
+<p>
+Áo dài không chỉ là một bộ trang phục mà còn là biểu tượng
+của nét đẹp văn hóa Việt Nam. Trang phục thể hiện sự duyên dáng,
+thanh lịch và bản sắc riêng của con người Việt.
+</p>
+
+<p>
+Trong các hoạt động giao lưu văn hóa, áo dài góp phần giới thiệu
+hình ảnh đất nước và con người Việt Nam đến bạn bè quốc tế.
+Đây cũng là trang phục được nhiều thế hệ yêu thích và trân trọng.
+</p>
+
+<p>
+Việc giữ gìn và phát huy giá trị áo dài là cách để thế hệ trẻ
+thể hiện tình yêu quê hương, niềm tự hào dân tộc và ý thức
+bảo tồn những nét đẹp truyền thống.
+</p>
+
+</section>
+
+<!-- THÔNG ĐIỆP -->
+<div class="message">
+
+<h2>THÔNG ĐIỆP SẮC VIỆT</h2>
+
+<p>
+Mỗi tà áo dài là một nét đẹp văn hóa,
+một niềm tự hào của dân tộc Việt Nam.
+</p>
+
+<p>
+Hãy cùng gìn giữ và lan tỏa vẻ đẹp áo dài
+đến các thế hệ hôm nay và mai sau.
+</p>
+
+</div>
+
+<center>
+<a href="index.html" class="back">
+← Quay về trang chủ
+</a>
+</center>
+
+</main>
+
+<footer>
+
+<h3>SẮC VIỆT – VẺ ĐẸP TRANG PHỤC TRUYỀN THỐNG</h3>
+
+<p>Thực hiện: Nhóm BÁ KHÍ NUMBER ONE – Lớp 12B7</p>
+
+<p>Gìn giữ nét đẹp truyền thống – Tự hào bản sắc dân tộc</p>
+
+</footer>
+
+</body>
+</html>

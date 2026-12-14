@@ -1,0 +1,892 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sắc Việt - Trang phục các vùng miền</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #fffaf2;
+    color: #392820;
+    line-height: 1.75;
+}
+
+header {
+    background: linear-gradient(120deg, #581c24, #963c38);
+    color: #fff5df;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 4px;
+}
+
+header p { font-size: 16px; }
+
+nav {
+    background: #42151b;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+nav a:hover, nav a.active {
+    background: #c49b59;
+    color: #321b14;
+}
+
+.hero {
+    min-height: 350px;
+    background: linear-gradient(120deg, #66252b, #a65c42);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 35px;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .48;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h2 {
+    font-size: 40px;
+    text-shadow: 1px 2px 5px #222;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 12px auto;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.heading {
+    text-align: center;
+    color: #762832;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.lead {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.intro {
+    background: #f2e5d0;
+    border-left: 6px solid #963c38;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px 0 45px;
+}
+
+.intro h3 {
+    color: #762832;
+    margin-bottom: 8px;
+}
+
+.region {
+    margin: 55px 0;
+}
+
+.region-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #762832;
+    font-size: 27px;
+    border-bottom: 2px solid #dfc69f;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.region-heading span {
+    background: #762832;
+    color: #fff5df;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.region-description {
+    margin-bottom: 22px;
+    text-align: justify;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #4a29151c;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.photo {
+    height: 245px;
+    background: linear-gradient(135deg, #e9d4b2, #b9785b);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5d2925;
+    text-align: center;
+    padding: 10px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo.no-image::after {
+    content: "Ảnh minh họa chưa tải được";
+    font-size: 14px;
+}
+
+.card-body { padding: 19px; }
+
+.tag {
+    display: inline-block;
+    background: #f2e3c9;
+    color: #74312b;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: #812d32;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    text-align: justify;
+    font-size: 15px;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+    background: #f7eee0;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 35px 0;
+}
+
+.detail .photo {
+    height: 300px;
+    border-radius: 10px;
+}
+
+.detail h3 {
+    color: #792a31;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.detail p { text-align: justify; }
+
+.comparison {
+    background: #70252d;
+    color: #fff7e9;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 45px;
+}
+
+.comparison h2 {
+    text-align: center;
+    color: #f4d99e;
+    margin-bottom: 18px;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.comparison-item {
+    background: #ffffff12;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+.comparison-item h3 {
+    color: #f5d99f;
+    margin-bottom: 6px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.gallery .photo {
+    height: 190px;
+    border-radius: 9px;
+}
+
+.caption {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.quote {
+    text-align: center;
+    color: #792a31;
+    font-style: italic;
+    font-size: 21px;
+    padding: 40px 10px;
+}
+
+footer {
+    background: #42151b;
+    color: #fff5df;
+    text-align: center;
+    padding: 25px;
+    margin-top: 45px;
+}
+
+@media(max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 600px) {
+    header h1 { font-size: 29px; }
+    .hero h2 { font-size: 28px; }
+    .grid, .detail, .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+    .container { width: 94%; }
+}
+/* Điều chỉnh banner đầu trang */
+header.site-banner {
+    height: 330px;
+    padding: 0;
+    background: none;
+    overflow: hidden;
+}
+
+header.site-banner img {
+    width: 100%;
+    height: auto%;
+    object-fit: contain;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-banner">
+    <img src="images/banner-moi.png" alt="Banner Sắc Việt">
+</header>
+
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html">Giới thiệu</a>
+    <a href="trang-phuc.html">Trang phục tiêu biểu</a>
+    <a href="vung-mien.html" class="active">Văn hóa vùng miền</a>
+    <a href="thu-vien.html">Thư viện ảnh</a>
+    <a href="lien-he.html">Liên hệ</a>
+</nav>
+
+<section class="hero">
+    <img
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Thai%20people%2C%20Vietnam.jpg"
+      alt="Trang phục truyền thống các dân tộc Việt Nam"
+      onerror="this.style.display='none'">
+    <div class="hero-content">
+        <h2>SẮC MÀU TRANG PHỤC BA MIỀN</h2>
+        <p>
+            Từ Bắc vào Nam, mỗi vùng đất đều mang một nét đẹp riêng,
+            góp phần tạo nên bức tranh văn hóa đa dạng của Việt Nam.
+        </p>
+    </div>
+</section>
+
+<main class="container">
+
+<h2 class="heading">Nét đẹp trang phục qua từng vùng miền</h2>
+
+<p class="lead">
+    Trang phục truyền thống không chỉ phản ánh phong tục và lối sống
+    mà còn thể hiện sự thích nghi với môi trường tự nhiên, điều kiện
+    sinh hoạt và bản sắc của từng cộng đồng.
+</p>
+
+<section class="intro">
+    <h3>Bốn không gian văn hóa đặc sắc</h3>
+    <p>
+        Miền Bắc nổi bật với trang phục thanh lịch, trang nhã và những
+        bộ trang phục dân tộc vùng núi nhiều màu sắc. Miền Trung có nét
+        duyên dáng của áo dài Huế và trang phục Chăm. Tây Nguyên gây ấn
+        tượng bởi thổ cẩm, màu chàm và hoa văn hình học. Miền Nam gắn
+        với áo bà ba giản dị, gần gũi với cuộc sống sông nước.
+    </p>
+</section>
+
+<!-- MIỀN BẮC -->
+<section class="region">
+
+    <h2 class="region-heading">
+        <span>01</span> MIỀN BẮC – VẺ ĐẸP THANH LỊCH
+    </h2>
+
+    <p class="region-description">
+        Trang phục miền Bắc có sự phong phú giữa đồng bằng và miền núi.
+        Ở vùng đồng bằng, áo tứ thân, áo mớ ba mớ bảy và áo the khăn xếp
+        gắn với sinh hoạt văn hóa truyền thống. Ở vùng núi phía Bắc,
+        người Mông, Dao, Thái có trang phục riêng với hoa văn và cách
+        phối màu đặc sắc.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ao%20Tu%20Than.jpg"
+                alt="Áo tứ thân miền Bắc"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Đồng bằng Bắc Bộ</span>
+                <h3>Áo tứ thân</h3>
+                <p>
+                    Áo tứ thân thường được kết hợp với yếm, váy đen,
+                    thắt lưng và khăn mỏ quạ. Trang phục gợi vẻ đẹp
+                    mộc mạc, duyên dáng của người phụ nữ Bắc Bộ.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/B%E1%BB%99%20trang%20ph%E1%BB%A5c%20quan%20h%E1%BB%8D%202.jpg"
+                alt="Trang phục quan họ Bắc Ninh"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Bắc Ninh</span>
+                <h3>Trang phục quan họ</h3>
+                <p>
+                    Liền anh thường mặc áo the, đội khăn xếp; liền chị
+                    mặc áo mớ ba mớ bảy, đội nón quai thao. Trang phục
+                    góp phần làm nên vẻ đẹp của dân ca quan họ.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Hmong%20women%20with%20traditional%20costume.jpg"
+                alt="Trang phục phụ nữ Mông"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Miền núi phía Bắc</span>
+                <h3>Trang phục dân tộc Mông</h3>
+                <p>
+                    Trang phục Mông nổi bật với váy xòe, màu sắc rực rỡ,
+                    hoa văn thêu và kỹ thuật trang trí cầu kỳ.
+                    Mỗi nhóm địa phương có những nét riêng.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Dao%20seamstress%2C%20Vietnam.jpg"
+                alt="Người Dao đỏ thêu trang phục"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Miền núi phía Bắc</span>
+                <h3>Trang phục Dao đỏ</h3>
+                <p>
+                    Trang phục Dao đỏ gây ấn tượng bởi sắc đỏ nổi bật,
+                    khăn đội đầu, hoa văn thêu và các chi tiết trang trí.
+                    Nghề thêu truyền thống được gìn giữ qua nhiều thế hệ.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Thai%20people%2C%20Vietnam.jpg"
+                alt="Người Thái trong trang phục truyền thống"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Tây Bắc</span>
+                <h3>Trang phục dân tộc Thái</h3>
+                <p>
+                    Phụ nữ Thái thường mặc áo cóm cùng váy dài,
+                    thắt lưng và khăn piêu. Hoa văn thổ cẩm thể hiện
+                    sự khéo léo và nét văn hóa riêng của cộng đồng.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- MIỀN TRUNG -->
+<section class="region">
+
+    <h2 class="region-heading">
+        <span>02</span> MIỀN TRUNG – NÉT DUYÊN VÀ BẢN SẮC
+    </h2>
+
+    <p class="region-description">
+        Miền Trung là không gian giao thoa của nhiều sắc thái văn hóa.
+        Áo dài Huế gợi vẻ đẹp nền nã, trang nhã; trong khi trang phục
+        truyền thống của người Chăm thể hiện dấu ấn riêng qua khăn,
+        váy, áo dài và kỹ thuật dệt vải.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg"
+                alt="Áo dài truyền thống Việt Nam"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Huế</span>
+                <h3>Áo dài Huế</h3>
+                <p>
+                    Áo dài thường gắn với hình ảnh dịu dàng của người
+                    phụ nữ Huế. Những gam màu nhẹ nhàng, kiểu dáng
+                    thanh thoát tạo nên vẻ đẹp trang nhã và kín đáo.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg"
+                alt="Phụ nữ Chăm trong trang phục truyền thống"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Nam Trung Bộ</span>
+                <h3>Trang phục người Chăm</h3>
+                <p>
+                    Trang phục Chăm thường có áo dài, váy và khăn đội đầu.
+                    Màu sắc cùng hoa văn trên vải thể hiện nét thẩm mỹ
+                    và truyền thống dệt lâu đời của cộng đồng.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Geedzi%C4%9Da%20festo%20en%20vila%C4%9Do%20apud%20Hue%2063.jpg"
+                alt="Trang phục trong sinh hoạt văn hóa ở Huế"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Văn hóa miền Trung</span>
+                <h3>Trang phục trong lễ hội</h3>
+                <p>
+                    Trong các dịp lễ hội và nghi lễ, trang phục thường
+                    được lựa chọn trang trọng, thể hiện sự tôn kính
+                    đối với truyền thống và cộng đồng.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- TÂY NGUYÊN -->
+<section class="region">
+
+    <h2 class="region-heading">
+        <span>03</span> TÂY NGUYÊN – SẮC MÀU THỔ CẨM
+    </h2>
+
+    <p class="region-description">
+        Tây Nguyên là nơi sinh sống của nhiều dân tộc như Ê Đê,
+        Gia Rai, Ba Na, Xơ Đăng và M'Nông. Trang phục truyền thống
+        thường sử dụng vải dệt thủ công, màu chàm, đen, đỏ cùng
+        những hoa văn hình học đặc trưng.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Costume%2C%20Gia-rai%2C%20Kon%20Tum%2C%201980%2C%20view%201%2C%20handmade%20cotton%2C%20natural%20dyes%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC04075.JPG"
+                alt="Trang phục Gia Rai ở Kon Tum"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Gia Rai</span>
+                <h3>Trang phục dân tộc Gia Rai</h3>
+                <p>
+                    Trang phục Gia Rai thường sử dụng nền vải sẫm màu,
+                    kết hợp những dải hoa văn đỏ và màu sáng.
+                    Áo, váy và khố được dệt thủ công, mang bản sắc
+                    văn hóa đặc trưng của Tây Nguyên.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Trang%20ph%E1%BB%A5c%20n%E1%BB%AF%20Bahnar.jpg"
+                alt="Trang phục nữ Ba Na"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Ba Na</span>
+                <h3>Trang phục dân tộc Ba Na</h3>
+                <p>
+                    Trang phục Ba Na gắn với nghề dệt thổ cẩm.
+                    Các họa tiết hình học và màu sắc tương phản
+                    tạo nên vẻ đẹp khỏe khoắn, mộc mạc,
+                    phản ánh đời sống cộng đồng.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Costumes%2C%20%28left%29%20Gia-rai%2C%20Gia%20Lai%2C%201981%2C%20handmade%20cotton%2C%20natural%20dyes%2C%20%28right%29%20Gie-Trieng%2C%20Kon%20Tum%2C%201940%2C%20handmade%20cotton%2C%20natural%20dyes%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC04086.JPG"
+                alt="Trang phục Gia Rai và Giẻ Triêng"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Giẻ Triêng và Gia Rai</span>
+                <h3>Nghệ thuật dệt thổ cẩm</h3>
+                <p>
+                    Vải thổ cẩm được dệt bằng kỹ thuật thủ công,
+                    sử dụng những hoa văn và màu sắc có ý nghĩa
+                    trong đời sống cộng đồng. Mỗi sản phẩm là
+                    kết quả của sự khéo léo và sáng tạo.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- MIỀN NAM -->
+<section class="region">
+
+    <h2 class="region-heading">
+        <span>04</span> MIỀN NAM – VẺ ĐẸP GIẢN DỊ, PHÓNG KHOÁNG
+    </h2>
+
+    <p class="region-description">
+        Trang phục Nam Bộ gắn liền với cuộc sống miệt vườn và sông nước.
+        Áo bà ba, quần đen và khăn rằn là những hình ảnh quen thuộc,
+        thể hiện sự giản dị, tiện dụng và gần gũi của con người miền Nam.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/AOBABA176.jpg"
+                alt="Áo bà ba Nam Bộ"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Nam Bộ</span>
+                <h3>Áo bà ba</h3>
+                <p>
+                    Áo bà ba có kiểu dáng gọn gàng, cài nút phía trước,
+                    thường mặc cùng quần dài. Trang phục thuận tiện
+                    cho sinh hoạt và lao động, gắn bó với người dân
+                    vùng đồng bằng sông Cửu Long.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Women%20Rowing%20-%20My%20Tho%20-%20Vietnam.JPG"
+                alt="Phụ nữ miền Tây chèo thuyền"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Miền Tây sông nước</span>
+                <h3>Áo bà ba trong đời sống</h3>
+                <p>
+                    Hình ảnh người phụ nữ trong trang phục giản dị
+                    giữa khung cảnh sông nước đã trở thành nét đẹp
+                    quen thuộc của miền Tây Nam Bộ.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="photo">
+                <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Peasant%20in%20%C3%A1o%20b%C3%A0%20ba.jpg"
+                alt="Người dân mặc áo bà ba"
+                loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+            </div>
+            <div class="card-body">
+                <span class="tag">Đời sống Nam Bộ</span>
+                <h3>Trang phục lao động</h3>
+                <p>
+                    Sự đơn giản, thoải mái và tiện dụng là những
+                    đặc điểm nổi bật của trang phục trong đời sống
+                    thường ngày của người dân Nam Bộ.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="detail">
+    <div class="photo">
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Th%E1%BB%95%20c%E1%BA%A9m%20c%E1%BB%A7a%20c%C3%A1c%20d%C3%A2n%20t%E1%BB%99c%20mi%E1%BB%81n%20B%E1%BA%AFc%20%E1%BB%9F%20L%C3%A0ng%20V%C4%83n%20h%C3%B3a%20c%C3%A1c%20D%C3%A2n%20t%E1%BB%99c%20Vi%E1%BB%87t%20Nam%20t%E1%BA%A1i%20S%C6%A1n%20T%C3%A2y%20n%C4%83m%202016.jpg"
+        alt="Thổ cẩm các dân tộc Việt Nam"
+        loading="lazy"
+        onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+    </div>
+    <div>
+        <h3>Thổ cẩm – dấu ấn văn hóa cộng đồng</h3>
+        <p>
+            Thổ cẩm là sản phẩm dệt thủ công có giá trị văn hóa và
+            thẩm mỹ. Những họa tiết, đường nét và màu sắc trên vải
+            phản ánh môi trường sống, quan niệm và sự sáng tạo
+            của từng cộng đồng dân tộc.
+        </p>
+    </div>
+</section>
+
+<section class="comparison">
+    <h2>5. Nét riêng của trang phục bốn vùng</h2>
+
+    <div class="comparison-grid">
+        <div class="comparison-item">
+            <h3>Miền Bắc</h3>
+            <p>Thanh lịch, trang nhã; nổi bật với áo tứ thân,
+            trang phục quan họ và nhiều loại thổ cẩm vùng núi.</p>
+        </div>
+
+        <div class="comparison-item">
+            <h3>Miền Trung</h3>
+            <p>Duyên dáng, tinh tế; có áo dài Huế và trang phục
+            truyền thống đặc sắc của người Chăm.</p>
+        </div>
+
+        <div class="comparison-item">
+            <h3>Tây Nguyên</h3>
+            <p>Đậm nét cộng đồng, nổi bật với vải dệt thủ công,
+            hoa văn hình học và màu sắc thổ cẩm.</p>
+        </div>
+
+        <div class="comparison-item">
+            <h3>Miền Nam</h3>
+            <p>Giản dị, phóng khoáng; áo bà ba gắn liền với
+            đời sống lao động và văn hóa sông nước.</p>
+        </div>
+    </div>
+</section>
+
+<h2 class="heading" style="margin-top:50px">
+    6. Bộ sưu tập hình ảnh bốn vùng miền
+</h2>
+
+<p class="lead">
+    Mỗi hình ảnh là một mảnh ghép tạo nên bức tranh văn hóa
+    trang phục đa dạng của Việt Nam.
+</p>
+
+<div class="gallery">
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ao%20Tu%20Than.jpg"
+            alt="Áo tứ thân" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Áo tứ thân miền Bắc</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hmong%20women%20with%20traditional%20costume.jpg"
+            alt="Trang phục Mông" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Trang phục Mông</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg"
+            alt="Áo dài" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Áo dài miền Trung</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg"
+            alt="Trang phục Chăm" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Trang phục Chăm</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Costume%2C%20Gia-rai%2C%20Kon%20Tum%2C%201980%2C%20view%201%2C%20handmade%20cotton%2C%20natural%20dyes%20-%20Vietnamese%20Women%27s%20Museum%20-%20Hanoi%2C%20Vietnam%20-%20DSC04075.JPG"
+            alt="Trang phục Gia Rai" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Trang phục Gia Rai</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trang%20ph%E1%BB%A5c%20n%E1%BB%AF%20Bahnar.jpg"
+            alt="Trang phục Ba Na" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Trang phục Ba Na</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/AOBABA176.jpg"
+            alt="Áo bà ba" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Áo bà ba Nam Bộ</p>
+    </div>
+
+    <div>
+        <div class="photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Women%20Rowing%20-%20My%20Tho%20-%20Vietnam.JPG"
+            alt="Đời sống miền Tây" loading="lazy"
+            onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        </div>
+        <p class="caption">Văn hóa sông nước</p>
+    </div>
+
+</div>
+
+<div class="quote">
+    “Mỗi vùng miền một sắc màu – Tất cả cùng tạo nên vẻ đẹp Việt Nam.”
+</div>
+
+</main>
+
+<footer>
+    <h3>SẮC VIỆT</h3>
+    <p>Gìn giữ bản sắc – Tôn vinh văn hóa – Tự hào dân tộc</p>
+    <p>Website tìm hiểu trang phục truyền thống Việt Nam</p>
+    <p>© 2026</p>
+</footer>
+
+</body>
+</html>

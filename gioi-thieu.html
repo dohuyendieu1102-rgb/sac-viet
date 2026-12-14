@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giới thiệu - Sắc Việt</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #fbf5ed;
+    color: #46352f;
+    line-height: 1.8;
+}
+
+header {
+    background: #702a32;
+    color: #fff8e9;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+header p {
+    font-size: 17px;
+    margin-top: 8px;
+    color: #f3dfb5;
+}
+
+nav {
+    background: #a34c47;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px 8px;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #702a32;
+}
+
+.banner {
+    min-height: 330px;
+    background:
+    linear-gradient(rgba(40,20,15,.48),rgba(40,20,15,.48)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Literature%20-%20Ao%20Dai.jpg") center 35%/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+    color: #fff1c9;
+}
+
+.banner h2 {
+    font-size: 38px;
+    text-shadow: 2px 3px 5px #30201a;
+}
+
+.banner p {
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 40px 22px;
+}
+
+.section-title {
+    color: #87363d;
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.intro {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(80,40,30,.08);
+    margin-bottom: 35px;
+    font-size: 17px;
+    text-align: justify;
+}
+
+.intro img {
+    width: 42%;
+    max-height: 300px;
+    object-fit: cover;
+    float: right;
+    margin: 5px 0 15px 22px;
+    border-radius: 12px;
+}
+
+.clear {
+    clear: both;
+}
+
+.history {
+    position: relative;
+    margin: 25px 0;
+}
+
+.history-item {
+    background: white;
+    padding: 23px;
+    margin: 20px 0;
+    border-left: 6px solid #a34c47;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(80,40,30,.08);
+}
+
+.history-item h3 {
+    color: #87363d;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.history-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-top: 13px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 13px rgba(80,40,30,.10);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 19px;
+}
+
+.card h3 {
+    color: #87363d;
+    margin-bottom: 8px;
+}
+
+.culture {
+    background: #f0e2d1;
+    padding: 30px;
+    border-radius: 14px;
+    margin-top: 35px;
+}
+
+.culture h2 {
+    color: #87363d;
+    margin-bottom: 12px;
+}
+
+.culture ul {
+    padding-left: 25px;
+}
+
+footer {
+    background: #702a32;
+    color: #fff4e4;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #f4d99e;
+}
+
+@media(max-width: 750px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .intro img {
+        width: 100%;
+        float: none;
+        margin: 10px 0;
+    }
+
+    .banner h2 {
+        font-size: 27px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
+
+@media(max-width: 450px) {
+    nav a {
+        font-size: 14px;
+        padding: 7px;
+    }
+}
+/* Điều chỉnh banner đầu trang */
+header.site-banner {
+    height: 330px;
+    padding: 0;
+    background: none;
+    overflow: hidden;
+}
+
+header.site-banner img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Thu nhỏ banner nội dung bên dưới menu */
+.banner {
+    min-height: 220px;
+}
+</style>
+</head>
+
+<body>
+<header class="site-banner">
+    <img src="images/banner-moi.png" alt="Banner Sắc Việt">
+</header>
+
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioi-thieu.html" class="active">Giới thiệu</a>
+    <a href="trang-phuc.html">Trang phục tiêu biểu</a>
+    <a href="vung-mien.html">Vùng miền</a>
+    <a href="thu-vien.html">Thư viện</a>
+    <a href="lien-he.html">Liên hệ</a>
+</nav>
+
+<section class="banner">
+    <div>
+        <h2>TRANG PHỤC TRUYỀN THỐNG VIỆT NAM</h2>
+        <p>Nét đẹp văn hóa được lưu giữ qua bao thế hệ</p>
+    </div>
+</section>
+
+<main class="container">
+
+<section>
+    <h2 class="section-title">I. GIỚI THIỆU CHUNG</h2>
+
+    <div class="intro">
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20in%20Ao%20Dai%20Dress%20%2829410320344%29.jpg"
+        alt="Phụ nữ Việt Nam trong trang phục áo dài"
+        onerror="this.style.display='none'">
+
+        <p>
+        Việt Nam là đất nước có nền văn hóa lâu đời với 54 dân tộc
+        anh em cùng sinh sống. Mỗi dân tộc, mỗi vùng miền đều có
+        những nét đẹp văn hóa riêng, được thể hiện qua phong tục,
+        tập quán, lễ hội và đặc biệt là trang phục truyền thống.
+        </p>
+
+        <p>
+        Trang phục truyền thống không chỉ đáp ứng nhu cầu mặc
+        mà còn phản ánh điều kiện tự nhiên, môi trường sống,
+        trình độ thủ công và quan niệm thẩm mỹ của con người.
+        Qua màu sắc, kiểu dáng và hoa văn, chúng ta có thể
+        nhận biết những nét đặc trưng của từng vùng miền.
+        </p>
+
+        <p>
+        Từ chiếc áo dài duyên dáng, áo tứ thân mộc mạc đến
+        áo bà ba giản dị và trang phục rực rỡ của các dân tộc
+        thiểu số, tất cả đều góp phần tạo nên bức tranh văn hóa
+        đa dạng, phong phú của Việt Nam.
+        </p>
+
+        <div class="clear"></div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">
+    II. LỊCH SỬ HÌNH THÀNH VÀ PHÁT TRIỂN ÁO DÀI
+    </h2>
+
+    <p style="text-align:center; margin-bottom:20px">
+    Chiếc áo dài đã trải qua nhiều giai đoạn thay đổi,
+    nhưng vẫn giữ được nét đẹp riêng của văn hóa Việt Nam.
+    </p>
+
+    <div class="history">
+
+        <div class="history-item">
+            <h3>1. Những trang phục cổ truyền xưa</h3>
+            <p>
+            Trước khi có hình dáng áo dài hiện đại, người Việt
+            đã sử dụng nhiều kiểu trang phục như áo giao lĩnh,
+            áo tứ thân. Đây là những trang phục gắn bó với
+            đời sống sinh hoạt và lao động của người dân.
+            Áo tứ thân đặc biệt quen thuộc với phụ nữ vùng
+            đồng bằng Bắc Bộ.
+            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Costumes%20Annamites%20Cambodgiens%20et%20Siamois%20%28Vietnamese%20Cambodian%20Thai%29%20c1870.jpg"
+            alt="Trang phục Việt Nam trong tư liệu xưa"
+            onerror="this.style.display='none'">
+        </div>
+
+        <div class="history-item">
+            <h3>2. Áo ngũ thân thời Nguyễn</h3>
+            <p>
+            Áo ngũ thân phát triển trong thời kỳ nhà Nguyễn.
+            Áo có năm thân vải, dáng rộng, cổ đứng và cài
+            khuy bên phải. Trang phục thể hiện sự kín đáo,
+            trang trọng và những quan niệm văn hóa của
+            người Việt thời bấy giờ.
+            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/PQ%202022%2C%20Th%C4%83ng%20Long%20c%E1%BB%95%20tr%E1%BA%A5n%20%28h%C3%B3a%20trang%20c%E1%BB%95%20ph%E1%BB%A5c%20Vi%E1%BB%87t%20n%E1%BB%AF%29%20%281%29.jpg"
+            alt="Trang phục cổ truyền Việt Nam"
+            onerror="this.style.display='none'">
+        </div>
+
+        <div class="history-item">
+            <h3>3. Áo dài cách tân vào thập niên 1930</h3>
+            <p>
+            Vào những năm 1930, áo dài có nhiều thay đổi
+            dưới sự sáng tạo của các họa sĩ, nhà thiết kế.
+            Họa sĩ Nguyễn Cát Tường với kiểu áo dài Le Mur
+            đã góp phần tạo nên diện mạo mới cho trang phục.
+            Họa sĩ Lê Phổ cũng có những sáng tạo quan trọng
+            trong quá trình phát triển áo dài.
+            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Ao%20dai%20quoc%20te.jpg"
+            alt="Áo dài trong quá trình cách tân"
+            onerror="this.style.display='none'">
+        </div>
+
+        <div class="history-item">
+            <h3>4. Áo dài trong những năm 1950 – 1970</h3>
+            <p>
+            Trong giai đoạn này, áo dài tiếp tục được hoàn
+            thiện về kiểu dáng. Những thiết kế ôm vừa cơ thể,
+            tay áo gọn gàng và tà áo mềm mại ngày càng phổ biến.
+            Áo dài trở thành trang phục quen thuộc trong
+            trường học, lễ hội và nhiều hoạt động xã hội.
+            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg"
+            alt="Áo dài Việt Nam"
+            onerror="this.style.display='none'">
+        </div>
+
+        <div class="history-item">
+            <h3>5. Áo dài Việt Nam ngày nay</h3>
+            <p>
+            Ngày nay, áo dài được sáng tạo với nhiều kiểu dáng,
+            chất liệu và màu sắc khác nhau. Áo dài xuất hiện
+            trong ngày lễ, Tết, cưới hỏi, biểu diễn nghệ thuật
+            và các sự kiện văn hóa. Dù có nhiều đổi mới,
+            chiếc áo dài vẫn giữ được nét duyên dáng,
+            thanh lịch và bản sắc dân tộc.
+            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20student%20girls%20in%20Temple%20of%20Literature.JPG"
+            alt="Học sinh Việt Nam mặc áo dài"
+            onerror="this.style.display='none'">
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">III. MỘT SỐ TRANG PHỤC TIÊU BIỂU</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg"
+            alt="Áo dài Việt Nam"
+            onerror="this.style.display='none'">
+            <div class="card-content">
+                <h3>Áo dài</h3>
+                <p>
+                Biểu tượng của vẻ đẹp duyên dáng, thanh lịch
+                và bản sắc văn hóa Việt Nam.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Trang%20ph%E1%BB%A5c%20Kinh.jpg"
+            alt="Trang phục truyền thống người Kinh"
+            onerror="this.style.display='none'">
+            <div class="card-content">
+                <h3>Trang phục người Kinh</h3>
+                <p>
+                Đa dạng về kiểu dáng, chất liệu, gắn liền
+                với đời sống văn hóa và sinh hoạt.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg"
+            alt="Trang phục truyền thống người Chăm"
+            onerror="this.style.display='none'">
+            <div class="card-content">
+                <h3>Trang phục người Chăm</h3>
+                <p>
+                Nổi bật với màu sắc, hoa văn và kỹ thuật
+                dệt truyền thống đặc sắc.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="culture">
+    <h2>IV. Ý NGHĨA CỦA TRANG PHỤC TRUYỀN THỐNG</h2>
+
+    <ul>
+        <li>
+        <b>Giá trị lịch sử:</b> Lưu giữ những dấu ấn
+        của từng thời kỳ phát triển dân tộc.
+        </li>
+
+        <li>
+        <b>Giá trị văn hóa:</b> Thể hiện phong tục,
+        tập quán và bản sắc riêng của cộng đồng.
+        </li>
+
+        <li>
+        <b>Giá trị nghệ thuật:</b> Thể hiện sự khéo léo
+        qua cách dệt vải, thêu thùa và trang trí hoa văn.
+        </li>
+
+        <li>
+        <b>Giá trị giáo dục:</b> Giúp thế hệ trẻ hiểu,
+        trân trọng và có ý thức bảo tồn di sản văn hóa.
+        </li>
+
+        <li>
+        <b>Giá trị quảng bá:</b> Góp phần giới thiệu
+        hình ảnh đất nước và con người Việt Nam đến bạn bè
+        quốc tế.
+        </li>
+    </ul>
+</section>
+
+<section style="text-align:center; padding:35px 10px">
+    <h2 class="section-title">THÔNG ĐIỆP</h2>
+    <p style="font-size:19px; color:#87363d; font-weight:bold">
+    "Giữ gìn trang phục truyền thống là giữ gìn
+    bản sắc và niềm tự hào dân tộc."
+    </p>
+</section>
+
+<section class="culture">
+    <h2>V. NGUỒN THAM KHẢO</h2>
+    <p>1. Cổng Thông tin Hội Liên hiệp Phụ nữ Việt Nam.</p>
+    <p>2. Sở Văn hóa, Thể thao và Du lịch thành phố Huế.</p>
+    <p>3. Wikimedia Commons – Tư liệu hình ảnh trang phục Việt Nam.</p>
+    <p>4. Kho dữ liệu Văn hóa số Quốc gia.</p>
+</section>
+
+</main>
+
+<footer>
+    <h3>✿ SẮC VIỆT ✿</h3>
+    <p>Gìn giữ nét đẹp truyền thống – Tự hào bản sắc dân tộc</p>
+    <p>Thực hiện: Nhóm BÁ KHÍ NUMBER ONE – Lớp 12B7</p>
+    <p>Website tìm hiểu trang phục truyền thống Việt Nam</p>
+    <p>© 2026 – Dự án học tập</p>
+</footer>
+
+</body>
+</html

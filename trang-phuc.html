@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sắc Việt - Trang phục truyền thống</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,Tahoma,sans-serif;
+ color:#39271f;background:#fffaf2;line-height:1.75
+}
+header{
+ background:linear-gradient(120deg,#581c24,#963c38);
+ color:#fff5df;text-align:center;padding:30px 15px
+}
+header h1{font-size:38px;letter-spacing:4px}
+nav{
+ background:#42151b;display:flex;justify-content:center;
+ flex-wrap:wrap;padding:12px;gap:8px
+}
+nav a{
+ color:white;text-decoration:none;padding:9px 14px;
+ border-radius:5px;font-size:14px
+}
+nav a:hover,nav .active{background:#c49b59;color:#321b14}
+.hero{
+ min-height:380px;
+ background:linear-gradient(#32140a77,#32140a99),
+ url("https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20student%20girls%20in%20Temple%20of%20Literature.JPG?width=1600") center/cover;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;color:white;padding:30px
+}
+.hero h2{font-size:40px;text-shadow:1px 2px 5px #222}
+.hero p{font-size:18px;max-width:750px;margin:12px auto}
+.container{width:92%;max-width:1200px;margin:45px auto}
+.heading{
+ text-align:center;color:#762832;font-size:29px;margin-bottom:15px
+}
+.lead{max-width:900px;margin:0 auto 30px;text-align:center}
+.intro-box{
+ background:#f2e5d0;padding:27px;border-radius:12px;
+ border-left:6px solid #963c38;margin:30px 0 45px
+}
+.intro-box h3{color:#762832;margin-bottom:10px}
+.intro-box p{text-align:justify}
+.grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:24px;margin-top:28px
+}
+.card{
+ background:white;border-radius:12px;overflow:hidden;
+ box-shadow:0 4px 15px #4a29151c;transition:.25s
+}
+.card:hover{transform:translateY(-5px)}
+.card img{
+ width:100%;height:245px;object-fit:cover;display:block;
+ background:#eadbc5
+}
+.card-body{padding:19px}
+.card h3{color:#812d32;font-size:21px;margin-bottom:8px}
+.card p{text-align:justify;font-size:15px}
+.tag{
+ display:inline-block;background:#f2e3c9;color:#74312b;
+ padding:3px 10px;border-radius:20px;font-size:12px;margin-bottom:8px
+}
+.detail{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:25px;align-items:center;margin:35px 0;
+ background:#f7eee0;padding:20px;border-radius:12px
+}
+.detail img{
+ width:100%;height:300px;object-fit:cover;border-radius:10px
+}
+.detail h3{color:#792a31;font-size:23px;margin-bottom:8px}
+.detail p{text-align:justify}
+.values{
+ background:#70252d;color:#fff7e9;padding:32px;
+ border-radius:12px;margin-top:45px
+}
+.values h2{text-align:center;color:#f4d99e;margin-bottom:18px}
+.value-grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:18px
+}
+.value{background:#ffffff12;padding:18px;border-radius:9px}
+.value h3{color:#f5d99f;margin-bottom:6px}
+.gallery{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:14px;margin-top:25px
+}
+.gallery img{
+ width:100%;height:190px;object-fit:cover;
+ border-radius:9px;background:#eadbc5
+}
+.caption{text-align:center;font-size:13px;margin-top:5px}
+.quote{
+ text-align:center;color:#792a31;font-style:italic;
+ font-size:21px;padding:40px 10px
+}
+footer{
+ background:#42151b;color:#fff5df;text-align:center;
+ padding:25px;margin-top:45px
+}
+@media(max-width:900px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ header h1{font-size:29px}
+ .hero h2{font-size:28px}
+ .grid,.detail,.value-grid{grid-template-columns:1fr}
+ .card img{height:230px}
+ .container{width:94%}
+}
+/* Điều chỉnh banner đầu trang */
+header.site-banner {
+    height: 330px;
+    padding: 0;
+    background: none;
+    overflow: hidden;
+}
+
+header.site-banner img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+<header class="site-banner">
+    <img src="images/banner-moi.png" alt="Banner Sắc Việt">
+</header>
+
+
+<nav>
+ <a href="index.html">Trang chủ</a>
+ <a href="gioi-thieu.html">Giới thiệu</a>
+ <a class="active" href="trang-phuc.html">Trang phục tiêu biểu</a>
+ <a href="vung-mien.html">Văn hóa vùng miền</a>
+ <a href="thu-vien.html">Thư viện ảnh</a>
+ <a href="lien-he.html">Liên hệ</a>
+</nav>
+
+<section class="hero">
+ <div>
+  <h2>VẺ ĐẸP TRANG PHỤC VIỆT NAM</h2>
+  <p>Muôn sắc màu văn hóa – Một niềm tự hào dân tộc</p>
+ </div>
+</section>
+
+<main class="container">
+
+<h2 class="heading">1. Sự đa dạng trong trang phục truyền thống</h2>
+
+<p class="lead">
+Trang phục truyền thống Việt Nam mang vẻ đẹp phong phú và đa dạng.
+Mỗi dân tộc, mỗi vùng miền đều có những kiểu trang phục riêng,
+thể hiện điều kiện sống, phong tục, tập quán và quan niệm thẩm mỹ.
+</p>
+
+<section class="intro-box">
+ <h3>Nét đặc sắc của trang phục Việt Nam</h3>
+ <p>
+ Sự đa dạng được thể hiện qua kiểu dáng, chất liệu, màu sắc và hoa văn.
+ Có trang phục mang vẻ đẹp thanh lịch, nhẹ nhàng; có trang phục nổi bật
+ bởi màu sắc rực rỡ và kỹ thuật thêu dệt cầu kỳ. Bên cạnh chức năng
+ sử dụng trong đời sống, trang phục còn xuất hiện trong lễ hội,
+ nghi lễ và các hoạt động văn hóa cộng đồng.
+ </p>
+</section>
+
+<h2 class="heading">2. Những trang phục tiêu biểu</h2>
+
+<p class="lead">
+Khám phá những bộ trang phục đặc sắc qua hình ảnh và câu chuyện văn hóa
+của từng vùng miền, dân tộc.
+</p>
+
+<div class="grid">
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg?width=900"
+ alt="Áo dài truyền thống Việt Nam">
+ <div class="card-body">
+  <span class="tag">Trang phục Việt</span>
+  <h3>Áo dài Việt Nam</h3>
+  <p>Áo dài có dáng áo ôm vừa phải, hai tà áo dài mềm mại, thường kết hợp
+  với quần dài. Trang phục tôn lên vẻ trang nhã và duyên dáng, thường
+  xuất hiện trong trường học, lễ cưới và các sự kiện quan trọng.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ao%20Tu%20Than.jpg?width=900"
+ alt="Áo tứ thân">
+ <div class="card-body">
+  <span class="tag">Đồng bằng Bắc Bộ</span>
+  <h3>Áo tứ thân</h3>
+  <p>Áo tứ thân gắn với hình ảnh người phụ nữ Bắc Bộ. Áo có bốn tà,
+  thường kết hợp với yếm, váy đen và khăn mỏ quạ. Trang phục gợi vẻ
+  đẹp mộc mạc, duyên dáng và đậm chất dân gian.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/AOBABA176.jpg?width=900"
+ alt="Áo bà ba Nam Bộ">
+ <div class="card-body">
+  <span class="tag">Nam Bộ</span>
+  <h3>Áo bà ba</h3>
+  <p>Áo bà ba là trang phục quen thuộc ở miền Nam, có kiểu dáng đơn giản,
+  thuận tiện cho sinh hoạt và lao động. Áo thường có hàng nút phía trước,
+  kết hợp với quần dài, gắn liền với hình ảnh người dân miền sông nước.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/B%E1%BB%99%20trang%20ph%E1%BB%A5c%20quan%20h%E1%BB%8D.jpg?width=900"
+ alt="Trang phục quan họ">
+ <div class="card-body">
+  <span class="tag">Văn hóa Kinh Bắc</span>
+  <h3>Áo the – khăn xếp và trang phục quan họ</h3>
+  <p>Liền anh thường mặc áo the, đội khăn xếp; liền chị mặc áo mớ ba
+  mớ bảy, đội nón quai thao. Trang phục tạo nên vẻ trang trọng,
+  duyên dáng của dân ca quan họ Bắc Ninh.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hmong%20women%20with%20traditional%20costume.jpg?width=900"
+ alt="Trang phục dân tộc Mông">
+ <div class="card-body">
+  <span class="tag">Dân tộc Mông</span>
+  <h3>Trang phục dân tộc Mông</h3>
+  <p>Trang phục Mông nổi bật với màu sắc rực rỡ, váy xòe, hoa văn thêu
+  và kỹ thuật trang trí công phu. Các họa tiết phản ánh đời sống,
+  quan niệm thẩm mỹ và sự khéo léo của người phụ nữ Mông.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg?width=900"
+ alt="Trang phục dân tộc Chăm">
+ <div class="card-body">
+  <span class="tag">Dân tộc Chăm</span>
+  <h3>Trang phục dân tộc Chăm</h3>
+  <p>Trang phục Chăm thường có áo dài, váy và khăn đội đầu với màu sắc
+  hài hòa. Vải dệt và hoa văn truyền thống thể hiện nét văn hóa lâu đời,
+  sự tinh tế trong nghề dệt của cộng đồng người Chăm.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ethnical%20Minority%20of%20North%20Vietnam.jpg?width=900"
+ alt="Trang phục các dân tộc miền núi">
+ <div class="card-body">
+  <span class="tag">Vùng núi</span>
+  <h3>Trang phục dân tộc vùng cao</h3>
+  <p>Trang phục của các cộng đồng miền núi rất đa dạng về màu sắc,
+  chất liệu và hoa văn. Mỗi nhóm dân tộc có cách trang trí và phối hợp
+  phụ kiện riêng, thể hiện bản sắc văn hóa của mình.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20traditional%20Vietnamese%20dress.jpg?width=900"
+ alt="Trang phục truyền thống Việt Nam">
+ <div class="card-body">
+  <span class="tag">Nghề dệt thủ công</span>
+  <h3>Trang phục thổ cẩm</h3>
+  <p>Thổ cẩm là sản phẩm dệt thủ công giàu giá trị văn hóa. Những đường
+  nét, hình khối và màu sắc trên vải thể hiện sự sáng tạo, kinh nghiệm
+  và truyền thống được gìn giữ qua nhiều thế hệ.</p>
+ </div>
+</article>
+
+<article class="card">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam%202011.jpg?width=900"
+ alt="Trang phục truyền thống miền Tây">
+ <div class="card-body">
+  <span class="tag">Miền Tây Nam Bộ</span>
+  <h3>Áo bà ba trong đời sống</h3>
+  <p>Áo bà ba không chỉ là trang phục lao động mà còn trở thành hình ảnh
+  thân thuộc trong văn hóa miền Tây. Sự giản dị và tiện dụng làm nên
+  nét đẹp gần gũi của trang phục này.</p>
+ </div>
+</article>
+
+</div>
+
+<section class="detail">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20student%20girls%20in%20Temple%20of%20Literature.JPG?width=1000"
+ alt="Nữ sinh mặc áo dài">
+ <div>
+  <h3>Áo dài – biểu tượng văn hóa Việt</h3>
+  <p>Áo dài ngày nay được sử dụng trong nhiều dịp đặc biệt và trở thành
+  hình ảnh quen thuộc khi giới thiệu văn hóa Việt Nam với bạn bè quốc tế.
+  Sự kết hợp giữa nét truyền thống và sáng tạo hiện đại giúp áo dài
+  tiếp tục được yêu mến qua nhiều thế hệ.</p>
+ </div>
+</section>
+
+<section class="detail">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg?width=1000"
+ alt="Trang phục Chăm">
+ <div>
+  <h3>Trang phục trong lễ hội truyền thống</h3>
+  <p>Trong các dịp lễ hội, trang phục góp phần tạo nên không khí trang
+  trọng và sinh động. Những bộ trang phục được chuẩn bị công phu còn
+  thể hiện sự trân trọng đối với tổ tiên, cộng đồng và truyền thống.</p>
+ </div>
+</section>
+
+<section class="values">
+ <h2>3. Giá trị văn hóa của trang phục truyền thống</h2>
+ <div class="value-grid">
+  <div class="value">
+   <h3>Giá trị lịch sử</h3>
+   <p>Lưu giữ dấu ấn của từng thời kỳ và phản ánh đời sống xã hội
+   của các thế hệ người Việt.</p>
+  </div>
+  <div class="value">
+   <h3>Giá trị thẩm mỹ</h3>
+   <p>Thể hiện sự sáng tạo qua kiểu dáng, màu sắc, hoa văn
+   và kỹ thuật dệt may thủ công.</p>
+  </div>
+  <div class="value">
+   <h3>Giá trị bản sắc</h3>
+   <p>Góp phần nhận diện nét riêng của từng dân tộc, từng vùng miền
+   trong cộng đồng các dân tộc Việt Nam.</p>
+  </div>
+  <div class="value">
+   <h3>Giá trị giáo dục</h3>
+   <p>Bồi dưỡng tình yêu quê hương, niềm tự hào dân tộc
+   và ý thức bảo tồn di sản văn hóa.</p>
+  </div>
+ </div>
+</section>
+
+<h2 class="heading" style="margin-top:45px">4. Góc hình ảnh trang phục Việt</h2>
+<p class="lead">Một số hình ảnh tiêu biểu về trang phục và văn hóa mặc của người Việt.</p>
+
+<div class="gallery">
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20%C3%A1o%20d%C3%A0i.jpg?width=700" alt="Áo dài">
+  <p class="caption">Áo dài Việt Nam</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ao%20Tu%20Than.jpg?width=700" alt="Áo tứ thân">
+  <p class="caption">Áo tứ thân</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/AOBABA176.jpg?width=700" alt="Áo bà ba">
+  <p class="caption">Áo bà ba</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hmong%20women%20with%20traditional%20costume.jpg?width=700" alt="Trang phục Mông">
+  <p class="caption">Trang phục Mông</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cham%20women%20with%20traditional%20costume%2C%20Vietnam.jpg?width=700" alt="Trang phục Chăm">
+  <p class="caption">Trang phục Chăm</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/B%E1%BB%99%20trang%20ph%E1%BB%A5c%20quan%20h%E1%BB%8D.jpg?width=700" alt="Trang phục quan họ">
+  <p class="caption">Trang phục quan họ</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20student%20girls%20in%20Temple%20of%20Literature.JPG?width=700" alt="Nữ sinh áo dài">
+  <p class="caption">Nữ sinh áo dài</p>
+ </div>
+ <div>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam%202011.jpg?width=700" alt="Trang phục miền Tây">
+  <p class="caption">Văn hóa miền Tây</p>
+ </div>
+</div>
+
+<div class="quote">
+“Giữ gìn trang phục truyền thống là gìn giữ một phần hồn cốt dân tộc.”
+</div>
+
+</main>
+
+<footer>
+ <h3>SẮC VIỆT</h3>
+ <p>Gìn giữ bản sắc – Tôn vinh văn hóa – Tự hào dân tộc</p>
+ <p>Website tìm hiểu trang phục truyền thống Việt Nam</p>
+ <p>© 2026</p>
+</footer>
+
+</body>
+</html>
